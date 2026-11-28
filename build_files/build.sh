@@ -27,7 +27,6 @@ dnf5 install -y \
     --setopt=exclude_from_weak=alacritty,waybar \
     niri \
     quickshell \
-    xfce-polkit \
     kitty \
     fastfetch \
     pavucontrol \
