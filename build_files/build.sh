@@ -24,7 +24,7 @@ rm "$policy_tmp"
 
 dnf5 install -y \
     --setopt=install_weak_deps=True \
-    --setopt=exclude_from_weak=alacritty,waybar \
+    --setopt=exclude_from_weak=alacritty,waybar,swaylock,fuzzel \
     niri \
     quickshell \
     kitty \
@@ -51,8 +51,6 @@ dnf5 install -y \
     nodejs \
     rust \
     cargo \
-    swayidle \
-    playerctl \
     brightnessctl \
     cava
 
