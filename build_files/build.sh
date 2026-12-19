@@ -40,7 +40,6 @@ dnf5 install -y \
     perl-Error \
     perl-Git \
     perl-TermReadKey \
-    python3-libdnf5 \
     clang \
     lld \
     cmake \
