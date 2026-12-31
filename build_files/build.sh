@@ -34,6 +34,7 @@ dnf5 install -y \
     breeze-cursor-theme \
     jetbrains-mono-fonts-all \
     fontawesome-fonts-all \
+    rsms-inter-fonts \
     socat \
     git \
     perl-Error \
